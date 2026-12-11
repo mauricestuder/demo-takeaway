@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<!-- DEMO-ENTWURF für Fotostudio Kamber, Liestal. Nicht vom Betrieb beauftragt.
+     Alle Angaben aus der bestehenden Website / Verzeichnissen, noch nicht bestätigt.
+     Keine Fotos vom Betrieb übernommen: Farbflächen stehen für seine eigenen Bilder.
+     Wird gelöscht, wenn der Betrieb kein Interesse hat. -->
+<title>Fotostudio Kamber – Fotostudio, Labor und Fotofachgeschäft in Liestal</title>
+<meta name="description" content="Fotostudio Kamber an der Büchelistrasse 4 in Liestal. Passfotos ohne Termin, Portraits, Familien, Hochzeiten, Fotolabor, Kameras und Reparaturen. Seit 1965.">
+<style>
+  :root {
+    --akzent: #c8102e; --akzent-dunkel: #9e0c24; --nacht: #141414; --nacht-2: #1f1f1f;
+    --tinte: #1a1a1a; --grau: #666; --linie: #e7e4df; --papier: #faf8f5; --weiss: #fff;
+    --breite: 1100px; --rund: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--papier); color: var(--tinte);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 17px; line-height: 1.55; }
+  a { color: var(--akzent); }
+  h1, h2, h3 { line-height: 1.12; margin: 0 0 .5em; letter-spacing: -0.015em; }
+  h1 { font-size: clamp(2.2rem, 6vw, 4rem); font-weight: 800; }
+  h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); font-weight: 750; }
+  h3 { font-size: 1.15rem; }
+  p { margin: 0 0 1em; }
+  .wrap { max-width: var(--breite); margin: 0 auto; padding: 0 20px; }
+  section { padding: 76px 0; }
+  .vorspann { color: var(--akzent); font-weight: 700; text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; margin-bottom: .6em; }
+  .knopf { display: inline-block; background: var(--akzent); color: #fff; text-decoration: none; padding: 14px 24px;
+    border-radius: 999px; font-weight: 650; border: 2px solid var(--akzent); transition: .15s; }
+  .knopf:hover { background: var(--akzent-dunkel); border-color: var(--akzent-dunkel); }
+  .knopf.leer { background: transparent; color: #fff; border-color: rgba(255,255,255,.5); }
+  .knopf.leer:hover { border-color: #fff; background: rgba(255,255,255,.08); }
+
+  .entwurf { background: #fff3c4; color: #5c4a00; text-align: center; padding: 8px 16px; font-size: .88rem; }
+
+  header { position: sticky; top: 0; z-index: 10; background: rgba(20,20,20,.9); backdrop-filter: blur(10px); border-bottom: 1px solid #2a2a2a; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+  .marke { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.1rem; letter-spacing: .02em; display: flex; align-items: center; gap: 10px; }
+  .marke .punkt { width: 14px; height: 14px; border-radius: 50%; background: var(--akzent); box-shadow: 0 0 0 4px rgba(200,16,46,.25); }
+  nav a { color: #ddd; text-decoration: none; margin-left: 24px; font-weight: 500; font-size: .95rem; }
+  nav a:hover { color: #fff; }
+  nav a.tel { color: #fff; background: var(--akzent); padding: 8px 14px; border-radius: 999px; }
+  @media (max-width: 760px) { nav a:not(.tel) { display: none; } }
+
+  .hero { background: radial-gradient(1200px 500px at 80% 20%, rgba(200,16,46,.35), transparent 60%), var(--nacht); color: #fff; padding: 96px 0 88px; overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+  .hero p.lead { color: #cfcfcf; font-size: 1.15rem; max-width: 34em; }
+  .hero .knoepfe { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+  .hero .klein { color: #999; font-size: .93rem; margin-top: 18px; }
+  .rahmen { position: relative; aspect-ratio: 4/5; border-radius: 18px; background: linear-gradient(160deg, #3a3a3a, #111); border: 1px solid #333; }
+  .rahmen::before { content: ""; position: absolute; inset: 18px; border: 1px dashed rgba(255,255,255,.18); border-radius: 10px; }
+  .rahmen span { position: absolute; left: 0; right: 0; bottom: 34px; text-align: center; color: #888; font-size: .85rem; }
+  .ecke { position: absolute; width: 34px; height: 34px; border-color: var(--akzent); border-style: solid; }
+  .ecke.a { top: -8px; left: -8px; border-width: 3px 0 0 3px; } .ecke.b { top: -8px; right: -8px; border-width: 3px 3px 0 0; }
+  .ecke.c { bottom: -8px; left: -8px; border-width: 0 0 3px 3px; } .ecke.d { bottom: -8px; right: -8px; border-width: 0 3px 3px 0; }
+  @media (max-width: 820px) { .hero .wrap { grid-template-columns: 1fr; } .rahmen { max-width: 360px; aspect-ratio: 4/3; } }
+
+  .pass { background: var(--akzent); color: #fff; padding: 34px 0; }
+  .pass .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .pass h2 { margin: 0; font-size: clamp(1.3rem, 2.6vw, 1.8rem); }
+  .pass p { margin: 4px 0 0; opacity: .9; }
+  .pass .knopf { background: #fff; color: var(--akzent); border-color: #fff; }
+
+  .karten { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); margin-top: 28px; }
+  .karte { background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--rund); padding: 26px; transition: .15s; }
+  .karte:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0,0,0,.06); }
+  .karte .icon { width: 44px; height: 44px; border-radius: 12px; background: #fbe7ea; color: var(--akzent); display: grid; place-items: center; font-size: 1.3rem; margin-bottom: 14px; }
+  .karte ul { margin: 10px 0 0; padding-left: 18px; color: var(--grau); }
+  .karte li { margin: 3px 0; }
+
+  .dunkel { background: var(--nacht-2); color: #eee; }
+  .dunkel .grau { color: #aaa; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  @media (max-width: 820px) { .split { grid-template-columns: 1fr; } }
+  .zahlen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 24px; }
+  .zahl { background: #2a2a2a; border-radius: 12px; padding: 18px; }
+  .zahl b { display: block; font-size: 1.8rem; color: #fff; }
+  .zahl span { color: #aaa; font-size: .88rem; }
+  .bildflaeche { aspect-ratio: 3/2; border-radius: var(--rund); background: linear-gradient(135deg, #3b3b3b, #1a1a1a); display: grid; place-items: center; color: #777; font-size: .9rem; border: 1px solid #333; }
+
+  .kontakt .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  @media (max-width: 820px) { .kontakt .wrap { grid-template-columns: 1fr; } }
+  table { border-collapse: collapse; width: 100%; max-width: 420px; }
+  td { padding: 10px 0; border-bottom: 1px solid var(--linie); }
+  td:last-child { text-align: right; white-space: nowrap; }
+  tr.heute td { font-weight: 700; color: var(--akzent); }
+  .faq details { border-bottom: 1px solid var(--linie); padding: 13px 0; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq p { margin: 8px 0 0; color: var(--grau); }
+
+  footer { background: var(--nacht); color: #999; padding: 36px 0; font-size: .9rem; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  footer a { color: #ccc; }
+</style>
+</head>
+<body>
+
+<div class="entwurf">Entwurf / Demo: Vorschlag für eine neue Website. Angaben noch nicht vom Fotostudio bestätigt.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marke" href="#"><span class="punkt"></span>Fotostudio Kamber</a>
+    <nav>
+      <a href="#angebot">Angebot</a>
+      <a href="#ueber">Über uns</a>
+      <a href="#kontakt">Öffnungszeiten</a>
+      <a class="tel" href="tel:+41619214653">061 921 46 53</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="vorspann">Fotostudio · Labor · Fachgeschäft · Liestal</div>
+      <h1>Ihr Profi rund ums Bild. Seit 1965.</h1>
+      <p class="lead">Portraits, Familien und Hochzeiten im eigenen Studio. Prints bis 1 Meter breit aus dem eigenen Labor. Kameras, Zubehör und Reparaturen mit Beratung vom Fachmann.</p>
+      <div class="knoepfe">
+        <a class="knopf" href="tel:+41619214653">Shooting anfragen</a>
+        <a class="knopf leer" href="#kontakt">Öffnungszeiten</a>
+      </div>
+      <p class="klein">Büchelistrasse 4, 4410 Liestal</p>
+    </div>
+    <div class="rahmen">
+      <i class="ecke a"></i><i class="ecke b"></i><i class="ecke c"></i><i class="ecke d"></i>
+      <span>Hier kommt ein Portrait aus Ihrem Studio</span>
+    </div>
+  </div>
+</section>
+
+<div class="pass">
+  <div class="wrap">
+    <div>
+      <h2>Passfotos sofort, ohne Termin</h2>
+      <p>Für Pass, ID, Bewerbung und Visum. Biometrisch korrekt, gleich zum Mitnehmen.</p>
+    </div>
+    <a class="knopf" href="#kontakt">Wann wir offen haben</a>
+  </div>
+</div>
+
+<section id="angebot">
+  <div class="wrap">
+    <div class="vorspann">Angebot</div>
+    <h2>Alles unter einem Dach</h2>
+    <div class="karten">
+      <div class="karte">
+        <div class="icon">◉</div>
+        <h3>Fotografie</h3>
+        <ul>
+          <li>Portraits und Familien</li>
+          <li>New Born und Kinder</li>
+          <li>Hochzeitsreportagen</li>
+          <li>Tiershootings</li>
+          <li>Business, Industrie und Werbung</li>
+          <li>Schul- und Kindergartenfotos</li>
+        </ul>
+      </div>
+      <div class="karte">
+        <div class="icon">▣</div>
+        <h3>Labor</h3>
+        <ul>
+          <li>Prints ab digital und analog</li>
+          <li>Posterdruck bis 110 × 1000 cm</li>
+          <li>Fine Art Canvas (Leinwand)</li>
+          <li>Filmentwicklung 135, 120, APS</li>
+          <li>Digitalisieren von Dias und Negativen</li>
+          <li>High End Retusche</li>
+        </ul>
+      </div>
+      <div class="karte">
+        <div class="icon">◎</div>
+        <h3>Verkauf</h3>
+        <ul>
+          <li>Spiegelreflex-, System- und Kompaktkameras</li>
+          <li>Sofortbildkameras</li>
+          <li>Stative, Feldstecher, Fernoptik</li>
+          <li>Bilderrahmen</li>
+          <li>Analoge Filme</li>
+        </ul>
+      </div>
+      <div class="karte">
+        <div class="icon">⚙</div>
+        <h3>Service, Miete, Kurse</h3>
+        <ul>
+          <li>Reparaturen und Sensorreinigung</li>
+          <li>Kameras, Objektive und Lichtsets mieten</li>
+          <li>Kamerakurse für Einsteiger</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dunkel" id="ueber">
+  <div class="wrap split">
+    <div>
+      <div class="vorspann">Über uns</div>
+      <h2>Ein Familienbetrieb in Liestal</h2>
+      <p class="grau">1965 hat Werner Kamber-Hunzinger das Fotostudio gegründet. Heute führt Michael Kamber den Betrieb mit einem Team aus ausgebildeten Fotofachleuten: im Studio, im Labor und im Laden an der Büchelistrasse.</p>
+      <div class="zahlen">
+        <div class="zahl"><b>1965</b><span>gegründet</span></div>
+        <div class="zahl"><b>3 in 1</b><span>Studio, Labor, Laden</span></div>
+        <div class="zahl"><b>Liestal</b><span>mitten in der Stadt</span></div>
+      </div>
+    </div>
+    <div class="bildflaeche">Hier kommt ein Foto vom Laden oder vom Team</div>
+  </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+  <div class="wrap">
+    <div>
+      <div class="vorspann">Öffnungszeiten</div>
+      <h2>Wann wir da sind</h2>
+      <table>
+        <tr data-tag="1"><td>Montag</td><td>geschlossen</td></tr>
+        <tr data-tag="2"><td>Dienstag</td><td>08:30–12:00 · 13:00–18:30</td></tr>
+        <tr data-tag="3"><td>Mittwoch</td><td>08:30–12:00 · 13:00–18:30</td></tr>
+        <tr data-tag="4"><td>Donnerstag</td><td>08:30–12:00 · 13:00–18:30</td></tr>
+        <tr data-tag="5"><td>Freitag</td><td>08:30–12:00 · 13:00–18:30</td></tr>
+        <tr data-tag="6"><td>Samstag</td><td>08:30–16:00</td></tr>
+        <tr data-tag="0"><td>Sonntag</td><td>geschlossen</td></tr>
+      </table>
+      <p style="margin-top:14px;color:var(--grau)">Shootings auch nach Vereinbarung.</p>
+    </div>
+    <div>
+      <div class="vorspann">Kontakt</div>
+      <h2>So erreichen Sie uns</h2>
+      <address style="font-style:normal">
+        <strong>Fotostudio Kamber</strong><br>
+        Büchelistrasse 4<br>
+        4410 Liestal<br>
+        <a href="https://maps.google.com/?q=Büchelistrasse+4,+4410+Liestal" target="_blank" rel="noopener">Auf der Karte anzeigen ↗</a>
+      </address>
+      <p style="margin-top:16px">
+        Telefon: <a href="tel:+41619214653">061 921 46 53</a><br>
+        E-Mail: <a href="mailto:bilder@fotostudio-kamber.ch">bilder@fotostudio-kamber.ch</a>
+      </p>
+      <p style="margin-top:20px"><a class="knopf" href="tel:+41619214653">Jetzt anrufen</a></p>
+      <div class="faq" style="margin-top:28px">
+        <details><summary>Brauche ich für Passfotos einen Termin?</summary><p>Nein. Einfach während der Öffnungszeiten vorbeikommen, die Fotos gibt es gleich zum Mitnehmen.</p></details>
+        <details><summary>Wie buche ich ein Shooting?</summary><p>Am einfachsten per Telefon oder E-Mail. Wir besprechen Idee, Ort und Termin.</p></details>
+        <details><summary>Kann ich meine alten Dias digitalisieren lassen?</summary><p>Ja, Dias, Negative und Vorlagen. Bringen Sie sie im Laden vorbei.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© <span id="jahr"></span> Fotostudio Kamber · Büchelistrasse 4, 4410 Liestal</div>
+    <div>Demo-Entwurf · Fotos folgen vom Studio</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('jahr').textContent = new Date().getFullYear();
+  var heute = document.querySelector('tr[data-tag="' + new Date().getDay() + '"]');
+  if (heute) heute.classList.add('heute');
+</script>
+</body>
+</html>
