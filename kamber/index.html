@@ -8,6 +8,7 @@
      Alle Angaben aus der bestehenden Website / Verzeichnissen, noch nicht bestätigt.
      Keine Fotos vom Betrieb übernommen: Farbflächen stehen für seine eigenen Bilder.
      Wird gelöscht, wenn der Betrieb kein Interesse hat. -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' fill='%23c8102e'/><path d='M12 9v22M12 21l11-12M16 17l10 14' stroke='%23fff' stroke-width='4' fill='none' stroke-linecap='square'/></svg>">
 <title>Fotostudio Kamber – Fotostudio, Labor und Fotofachgeschäft in Liestal</title>
 <meta name="description" content="Fotostudio Kamber an der Büchelistrasse 4 in Liestal. Passfotos ohne Termin, Portraits, Familien, Hochzeiten, Fotolabor, Kameras und Reparaturen. Seit 1965.">
 <style>
@@ -40,11 +41,14 @@
   header { position: sticky; top: 0; z-index: 10; background: rgba(20,20,20,.9); backdrop-filter: blur(10px); border-bottom: 1px solid #2a2a2a; }
   header .wrap { display: flex; align-items: center; justify-content: space-between; height: 66px; }
   .marke { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.1rem; letter-spacing: .02em; display: flex; align-items: center; gap: 10px; }
-  .marke .punkt { width: 12px; height: 12px; border-radius: 0; background: var(--akzent); }
+  .marke .logo { width: 34px; height: 34px; flex: none; }
+  .marke span { font-weight: 500; line-height: 1.1; }
+  .marke b { font-weight: 800; }
+  .marke small { display: block; font-size: .68rem; color: #999; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; margin-top: 3px; }
   nav a { color: #ddd; text-decoration: none; margin-left: 24px; font-weight: 500; font-size: .95rem; }
   nav a:hover { color: #fff; }
-  nav a.tel { color: #fff; background: var(--akzent); padding: 8px 14px; border-radius: 3px; }
-  @media (max-width: 760px) { nav a:not(.tel) { display: none; } }
+  nav a.tel { white-space: nowrap; color: #fff; background: var(--akzent); padding: 8px 14px; border-radius: 3px; }
+  @media (max-width: 760px) { nav a:not(.tel) { display: none; } nav a.tel { margin-left: 8px; } .marke small { display: none; } }
 
   .hero { background: var(--nacht); color: #fff; padding: 96px 0 88px; overflow: hidden; }
   .hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
@@ -52,15 +56,30 @@
   .hero .knoepfe { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
   .hero .klein { color: #999; font-size: .93rem; margin-top: 18px; }
   .rahmen { margin: 0; }
-  .rahmen .foto { aspect-ratio: 4/5; background: #262626; }
+  .rahmen .foto, .foto-bild { background: #262626; overflow: hidden; }
+  .rahmen .foto { aspect-ratio: 4/5; }
+  .foto img, .foto-bild img, .bildflaeche img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .streifen { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 12px; margin-top: 28px; }
+  .streifen .foto-bild { height: 240px; }
+  @media (max-width: 760px) { .streifen .foto-bild { height: 150px; } }
+  @media (max-width: 760px) { .streifen { grid-template-columns: 1fr 1fr; } .streifen .foto-bild:first-child { grid-column: 1 / -1; } }
   .rahmen figcaption { color: #777; font-size: .85rem; margin-top: 10px; }
   @media (max-width: 820px) { .hero .wrap { grid-template-columns: 1fr; } .rahmen { max-width: 360px; } .rahmen .foto { aspect-ratio: 4/3; } }
 
-  .pass { background: var(--akzent); color: #fff; padding: 34px 0; }
-  .pass .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-  .pass h2 { margin: 0; font-size: clamp(1.3rem, 2.6vw, 1.8rem); }
-  .pass p { margin: 4px 0 0; opacity: .9; }
-  .pass .knopf { background: #fff; color: var(--akzent); border-color: #fff; }
+  .pass { border-bottom: 1px solid var(--linie); }
+  .pass .wrap { display: grid; grid-template-columns: auto 1fr; gap: 64px; align-items: center; }
+  .pass .grau, .grau { color: var(--grau); }
+  .passbild { position: relative; padding: 0 0 26px 34px; }
+  .passfoto { width: 175px; aspect-ratio: 35/45; background: #ddd; border: 8px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.15); overflow: hidden; }
+  .passfoto img { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(1); }
+  .masz-b, .masz-h { position: absolute; font-size: .75rem; color: var(--grau); }
+  .masz-b { bottom: 0; left: 34px; width: 191px; text-align: center; border-top: 1px solid #bbb; padding-top: 4px; }
+  .masz-h { left: 0; top: 0; height: 191px; writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; border-left: 1px solid #bbb; padding-left: 4px; }
+  .haken { list-style: none; padding: 0; margin: 0 0 20px; }
+  .haken li { padding: 6px 0 6px 26px; position: relative; }
+  .haken li::before { content: "✓"; position: absolute; left: 0; color: var(--akzent); font-weight: 700; }
+  .textlink { font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--akzent); padding-bottom: 2px; }
+  @media (max-width: 760px) { .pass .wrap { grid-template-columns: 1fr; gap: 32px; } }
 
   .karten { display: grid; gap: 36px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 32px; }
   .karte { border-top: 2px solid var(--tinte); padding-top: 16px; }
@@ -99,7 +118,7 @@
 
 <header>
   <div class="wrap">
-    <a class="marke" href="#"><span class="punkt"></span>Fotostudio Kamber</a>
+    <a class="marke" href="#"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#c8102e"/><path d="M12 9v22M12 21l11-12M16 17l10 14" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="square"/></svg><span>Fotostudio <b>Kamber</b><small>seit 1965 · Liestal</small></span></a>
     <nav>
       <a href="#angebot">Angebot</a>
       <a href="#ueber">Über uns</a>
@@ -122,26 +141,42 @@
       <p class="klein">Büchelistrasse 4, 4410 Liestal</p>
     </div>
     <figure class="rahmen">
-      <div class="foto"></div>
-      <figcaption>Platz für ein Portrait aus Ihrem Studio</figcaption>
+      <div class="foto"><img src="https://unsplash.com/photos/mC852jACK1g/download?w=1200" alt="Portrait im Studio (Platzhalterbild)" loading="lazy" onerror="this.remove()"></div>
+      <figcaption>Platzhalterbild, später ein Portrait aus Ihrem Studio</figcaption>
     </figure>
   </div>
 </section>
 
-<div class="pass">
+<section class="pass">
   <div class="wrap">
-    <div>
-      <h2>Passfotos sofort, ohne Termin</h2>
-      <p>Für Pass, ID, Bewerbung und Visum. Biometrisch korrekt, gleich zum Mitnehmen.</p>
+    <div class="passbild">
+      <div class="masz-b">35 mm</div>
+      <div class="passfoto"><img src="https://unsplash.com/photos/_d0Uv9sIEmY/download?w=600" alt="Beispiel Passfoto (Platzhalterbild)" loading="lazy" onerror="this.remove()"></div>
+      <div class="masz-h">45 mm</div>
     </div>
-    <a class="knopf" href="#kontakt">Wann wir offen haben</a>
+    <div>
+      <div class="vorspann">Passfotos</div>
+      <h2>Passfotos sofort, ohne Termin</h2>
+      <p class="grau">Vorbeikommen, hinsetzen, mitnehmen. In wenigen Minuten haben Sie Ihre Fotos in der Hand.</p>
+      <ul class="haken">
+        <li>Für Pass, ID, Bewerbung und Visum</li>
+        <li>Biometrisch korrekt nach Vorgaben</li>
+        <li>Gleich zum Mitnehmen</li>
+      </ul>
+      <a class="textlink" href="#kontakt">Öffnungszeiten ansehen →</a>
+    </div>
   </div>
-</div>
+</section>
 
 <section id="angebot">
   <div class="wrap">
     <div class="vorspann">Angebot</div>
     <h2>Alles unter einem Dach</h2>
+    <div class="streifen">
+      <div class="foto-bild"><img src="https://unsplash.com/photos/YbeTX1evE1w/download?w=1200" alt="Studiolicht (Platzhalterbild)" loading="lazy" onerror="this.remove()"></div>
+      <div class="foto-bild"><img src="https://unsplash.com/photos/a0K63ltROzQ/download?w=800" alt="Alte Kamera im Regal (Platzhalterbild)" loading="lazy" onerror="this.remove()"></div>
+      <div class="foto-bild"><img src="https://unsplash.com/photos/Pfv4eaNNFmM/download?w=800" alt="Objektiv (Platzhalterbild)" loading="lazy" onerror="this.remove()"></div>
+    </div>
     <div class="karten">
       <div class="karte">
         <span class="nr">01</span>
@@ -203,7 +238,7 @@
         <div class="zahl"><b>Liestal</b><span>mitten in der Stadt</span></div>
       </div>
     </div>
-    <div class="bildflaeche">Hier kommt ein Foto vom Laden oder vom Team</div>
+    <div class="bildflaeche"><img src="https://unsplash.com/photos/mZYQeqmvcH4/download?w=1200" alt="Fotostudio mit Licht und Hintergrund (Platzhalterbild)" loading="lazy" onerror="this.remove()"></div>
   </div>
 </section>
 
@@ -249,7 +284,7 @@
 <footer>
   <div class="wrap">
     <div>© <span id="jahr"></span> Fotostudio Kamber · Büchelistrasse 4, 4410 Liestal</div>
-    <div>Demo-Entwurf · Fotos folgen vom Studio</div>
+    <div>Demo-Entwurf · Platzhalterbilder von Unsplash, Fotos folgen vom Studio</div>
   </div>
 </footer>
 
